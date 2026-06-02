@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Solutions - Soluciones Tecnológicas a tu Medida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#inicio">Tech Solutions</a>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Soluciones Tecnológicas a tu Medida</h1>
+            <p class="hero-subtitle">Transformamos tu negocio con tecnología innovadora, escalable y segura. Desde la consultoría hasta la implementación, estamos contigo en cada paso.</p>
+            <a href="#contacto" class="btn btn-primary">Solicitar Consulta</a>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">&#9729;</div>
+                    <h3 class="card-title">Consultoría en Cloud Computing</h3>
+                    <p class="card-description">Migración, optimización y gestión de infraestructura en la nube para maximizar eficiencia y reducir costos operativos.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">&#128187;</div>
+                    <h3 class="card-title">Desarrollo de Aplicaciones Web</h3>
+                    <p class="card-description">Diseño y desarrollo de aplicaciones web modernas, rápidas y escalables adaptadas a las necesidades de tu negocio.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">&#128274;</div>
+                    <h3 class="card-title">Seguridad Informática</h3>
+                    <p class="card-description">Protegemos tus sistemas y datos con auditorías, monitoreo y estrategias de ciberseguridad de última generación.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="testimonios">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <div class="testimonios-grid">
+                <blockquote class="testimonio">
+                    <p class="testimonio-texto">"Tech Solutions transformó completamente nuestra infraestructura digital. El equipo es profesional, rápido y realmente entiende las necesidades del negocio."</p>
+                    <footer class="testimonio-autor">
+                        <strong>María González</strong>
+                        <span>Directora de Tecnología, InnovaCorp</span>
+                    </footer>
+                </blockquote>
+                <blockquote class="testimonio">
+                    <p class="testimonio-texto">"Gracias a su consultoría en cloud, redujimos nuestros costos operativos en un 40%. Su enfoque personalizado hizo toda la diferencia."</p>
+                    <footer class="testimonio-autor">
+                        <strong>Carlos Ramírez</strong>
+                        <span>CEO, DigitalPlus</span>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="info-icon" aria-hidden="true">&#9993;</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contacto@techsolutions.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon" aria-hidden="true">&#9742;</span>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p>+52 55 1234 5678</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon" aria-hidden="true">&#128205;</span>
+                        <div>
+                            <strong>Dirección</strong>
+                            <p>Av. Tecnología 123, Ciudad de México</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contacto-form" action="#" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; <span id="year"></span> Tech Solutions. Todos los derechos reservados.</p>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">Twitter</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
